@@ -6,4 +6,4 @@ for (i = 1; i < 10; i++) {
 }
 ```
 
-[Page 2]()
+[Page 2](https://github.com/FTC-10635/ftc_app-master/wiki/page-2)
